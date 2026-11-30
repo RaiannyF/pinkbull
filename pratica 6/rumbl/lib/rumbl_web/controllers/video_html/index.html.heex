@@ -1,0 +1,47 @@
+
+<div class="min-h-screen bg-slate-100 flex">
+  <aside class="w-48 shrink-0 bg-slate-800 text-white p-6">
+    <h2 class="text-xl font-bold">Rumbl</h2>
+  </aside>
+
+  <main class="flex-1 p-8">
+    <div class="max-w-5xl mx-auto bg-white rounded-lg shadow-sm p-8">
+      <h1 class="text-2xl font-bold text-slate-800 mb-6">
+        Todos os Vídeos
+      </h1>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b-2 border-slate-200 text-slate-700">
+              <th class="p-3">ID</th>
+              <th class="p-3">Título</th>
+              <th class="p-3">URL</th>
+              <th class="p-3">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr :for={video <- @videos}
+                class="border-b border-slate-200 hover:bg-slate-50">
+              <td class="p-3">{video.id}</td>
+              <td class="p-3 font-medium">{video.title}</td>
+              <td class="p-3 text-slate-500">
+                <a href={video.url} target="_blank"
+                   class="text-blue-600 hover:underline">
+                  Link para vídeo
+                </a>
+              </td>
+              <td class="p-3">
+                <.link navigate={~p"/videos/#{video.id}"}
+                       class="text-blue-700 underline">
+                  Ver
+                </.link>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>

@@ -1,0 +1,42 @@
+
+<div class="min-h-screen bg-slate-100 flex">
+  <aside class="w-48 shrink-0 bg-slate-800 text-white p-6">
+    <h2 class="text-xl font-bold">Rumbl</h2>
+    <.link navigate={~p"/videos"}
+           class="block mt-6 text-slate-300 hover:text-white">
+      Todos os vídeos
+    </.link>
+  </aside>
+
+  <main class="flex-1 p-8">
+    <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-sm p-8">
+      <h1 class="text-2xl font-bold text-slate-800 mb-6">
+        Vídeo {@video.id}
+      </h1>
+
+      <div class="space-y-3 text-slate-700">
+        <p><strong>ID:</strong> {@video.id}</p>
+        <p><strong>Título:</strong> {@video.title}</p>
+        <p>
+          <strong>URL:</strong>
+          <a href={@video.url} target="_blank"
+             class="text-blue-600 underline">
+            Link para vídeo
+          </a>
+        </p>
+      </div>
+
+      <div class="mt-6 aspect-video bg-slate-300 flex items-center justify-center rounded">
+        <a href={@video.url} target="_blank"
+           class="bg-slate-700 text-white rounded-full w-14 h-14 flex items-center justify-center text-2xl hover:bg-slate-900">
+          ▶
+        </a>
+      </div>
+
+      <.link navigate={~p"/videos"}
+             class="inline-block mt-6 text-blue-700 underline">
+        Voltar para vídeos
+      </.link>
+    </div>
+  </main>
+</div>
