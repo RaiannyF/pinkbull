@@ -1,0 +1,14 @@
+<div class="users-container">
+  <h1>Novo usuário</h1>
+
+  <form action="/users" method="post">
+    <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+    <label>Nome</label> <input type="text" name="user[name]" required /> <label>Username</label>
+    <input type="text" name="user[username]" required /> <button type="submit">Salvar</button>
+  </form>
+
+  <%= for {field, {message, _opts}} <- @changeset.errors do %>
+    <p>{field}: {message}</p>
+  <% end %>
+  <a href="/users">Voltar</a>
+</div>

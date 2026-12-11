@@ -1,0 +1,26 @@
+<h1>Criar conta</h1>
+
+<form action="/users" method="post">
+  <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+
+  <div>
+    <label for="name">Nome</label>
+    <input id="name" name="user[name]" type="text" required />
+  </div>
+
+  <div>
+    <label for="username">Nome de usuário</label>
+    <input id="username" name="user[username]" type="text" required />
+  </div>
+
+  <div>
+    <label for="password">Senha</label>
+    <input id="password" name="user[password]" type="password" required />
+  </div>
+
+  <button type="submit">Cadastrar</button>
+</form>
+
+<p>
+  Já tem uma conta? <.link navigate={~p"/sessions/new"}>Entrar</.link>
+</p>

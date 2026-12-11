@@ -1,11 +1,37 @@
-# Elixir / Phoenix
-_build/
-deps/
-.coverage/
-.elixir_ls/
 
-# Node
-node_modules/
+# Elixir / Mix
+/rumblr/_build/
+/rumblr/deps/
+/rumblr/cover/
+/rumblr/doc/
+/rumblr/.elixir_ls/
 
-# Arquivos temporários
+# Phoenix
+/rumblr/priv/static/assets/
+/rumblr/priv/static/cache_manifest.json
+
+# Node.js
+/rumblr/assets/node_modules/
+/rumblr/node_modules/
+
+# Logs
 *.log
+
+# Ambiente local
+.env
+.env.*
+!.env.example
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+*.swp
+*.swo

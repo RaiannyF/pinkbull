@@ -1,0 +1,18 @@
+<h1>Editar perfil</h1>
+
+<form action={"/users/#{@user.id}"} method="post">
+  <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+  <input type="hidden" name="_method" value="put" />
+
+  <div>
+    <label for="name">Nome</label>
+    <input id="name" name="user[name]" type="text" value={@user.name} required />
+  </div>
+
+  <div>
+    <label for="username">Nome de usuário</label>
+    <input id="username" name="user[username]" type="text" value={@user.username} required />
+  </div>
+
+  <button type="submit">Salvar alterações</button>
+</form>

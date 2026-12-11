@@ -1,0 +1,7 @@
+<h1>Usuários</h1>
+
+<ul>
+  <li :for={user <- @users}>
+    <.link navigate={~p"/users/#{user.id}"}>{user.name}</.link>
+  </li>
+</ul>

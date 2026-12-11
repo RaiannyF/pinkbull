@@ -1,0 +1,98 @@
+.users-container {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.users-container h1 {
+  color: #252b36;
+  margin-bottom: 25px;
+}
+
+.users-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+.users-container th,
+.users-container td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.users-container th {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.users-container a,
+.users-container button {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+.users-container a {
+  background: #2563eb;
+  color: white;
+}
+
+.users-container button {
+  background: #dc2626;
+  color: white;
+}
+
+.users-container input[type="text"] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.users-container button:hover,
+.users-container a:hover {
+  opacity: 0.85;
+}
+
+.users-container {
+  background-color: #ffffff;
+  color: #252b36;
+}
+
+.users-container h1,
+.users-container label,
+.users-container td,
+.users-container p {
+  color: #252b36;
+}
+
+.users-container th {
+  color: #374151;
+  background-color: #f3f4f6;
+}
+
+.users-container input {
+  color: #252b36;
+  background-color: #ffffff;
+}
+
+.users-container a {
+  color: #ffffff;
+}
+
+.users-container button {
+  color: #ffffff;
+}

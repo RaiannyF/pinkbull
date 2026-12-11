@@ -1,0 +1,21 @@
+<h1>Entrar</h1>
+
+<form action="/sessions" method="post">
+  <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+
+  <div>
+    <label for="username">Nome de usuário</label>
+    <input id="username" name="session[username]" type="text" required />
+  </div>
+
+  <div>
+    <label for="password">Senha</label>
+    <input id="password" name="session[password]" type="password" required />
+  </div>
+
+  <button type="submit">Entrar</button>
+</form>
+
+<p>
+  Não tem uma conta? <.link navigate={~p"/users/new"}>Cadastre-se</.link>
+</p>

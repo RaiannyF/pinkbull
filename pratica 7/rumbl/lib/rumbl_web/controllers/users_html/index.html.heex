@@ -1,0 +1,45 @@
+<div class="users-container">
+  <h1>Usuários cadastrados</h1>
+
+  <p><a href="/users/new">Cadastrar novo usuário</a></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+
+        <th>Username</th>
+
+        <th>Ações</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <%= for user <- @users do %>
+        <tr>
+          <td>{user.name}</td>
+
+          <td>{user.username}</td>
+
+          <td>
+            <a href={"/users/#{user.id}/edit"}>Editar</a>
+            <form action={"/users/#{user.id}"} method="post" style="display:inline">
+              <input type="hidden" name="_method" value="delete" />
+              <input
+                type="hidden"
+                name="_csrf_token"
+                value={Plug.CSRFProtection.get_csrf_token()}
+              />
+              <button
+                type="submit"
+                onclick="return confirm('Deseja excluir este usuário?')"
+              >
+                Excluir
+              </button>
+            </form>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
